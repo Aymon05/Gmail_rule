@@ -1,2 +1,2 @@
-# Gmail_rule 
-There are some rules that we have to follow when we open Gmail account. It is a simple interactive python program that assures those rules 
+# Python_Projects
+These are some small python projects to improve coding skills.
