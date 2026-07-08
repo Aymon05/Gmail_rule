@@ -1,2 +1,2 @@
-# Python_Projects
-These are some python projects to improve coding skills.
+# Gmail_rule 
+There are some rules that we have to follow when we open Gmail account. It is a simple interactive python program that assures those rules 
